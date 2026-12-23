@@ -1,9 +1,9 @@
 {
- "generado": "2026-12-22T12:48:18+00:00",
+ "generado": "2026-12-23T12:27:36+00:00",
  "llamadas_ia": 0,
  "sitios": [
   {
-   "actualizado": "2026-12-22T12:48:06+00:00",
+   "actualizado": "2026-12-23T12:27:03+00:00",
    "detalle": "la web ya tiene feed: suscríbete a ese",
    "entradas": 0,
    "estado": "feed_propio",
@@ -14,7 +14,7 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-12-22T12:48:09+00:00",
+   "actualizado": "2026-12-23T12:27:07+00:00",
    "detalle": "la web ya tiene feed: suscríbete a ese",
    "entradas": 0,
    "estado": "feed_propio",
@@ -25,15 +25,15 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-12-22T12:48:16+00:00",
-   "detalle": "la web ya tiene feed: suscríbete a ese",
+   "actualizado": "2026-12-23T12:27:13+00:00",
+   "detalle": "HTTP 403: la web rechaza la petición (suele ser un bloqueo a las conexiones automáticas desde servidores como los de GitHub)",
    "entradas": 0,
-   "estado": "feed_propio",
-   "feed_propio": "https://www.abc.es/rss/2.0/sevilla/",
+   "estado": "error",
+   "feed_propio": "",
    "id": "abc-es-sevilla-ciudad",
    "nombre": "www.abc.es/sevilla/ciudad",
    "url": "https://www.abc.es/sevilla/ciudad",
-   "user_agent": "feedmaker"
+   "user_agent": "navegador"
   }
  ]
 }
